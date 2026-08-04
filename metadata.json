@@ -1,0 +1,6 @@
+{
+  "name": "Pencatatan Pemasukan dan Pengeluaran",
+  "description": "Aplikasi pencatatan keuangan harian untuk mengelola pemasukan, pengeluaran, anggaran, dan analisis grafik transaksi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
